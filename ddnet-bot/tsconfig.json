@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",           // версия JS на выходе
+    "module": "CommonJS",         // Node.js использует CommonJS
+    "strict": true,               // строгая проверка типов
+    "esModuleInterop": true,      // чтобы import из CommonJS работал
+    "outDir": "./dist",           // куда компилировать JS
+    "rootDir": "./src",           // откуда брать TS файлы
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],        // все TS файлы в src
+  "exclude": ["node_modules"]
+}
